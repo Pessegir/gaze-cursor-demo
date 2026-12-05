@@ -1,0 +1,6 @@
+# Session recordings are personal data and are never committed.
+data/*
+!data/.gitkeep
+*.edf
+*.asv
+.DS_Store
